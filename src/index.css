@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+body { @apply bg-teal-50 text-slate-800; }
+input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2; }
